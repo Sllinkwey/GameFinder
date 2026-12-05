@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameFinder | Descubra seu próximo jogo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+
+        <a href="#" class="logo">Game<span>Finder</span></a>
+
+        <nav class="navegacao">
+            <a href="#inicio">Início</a>
+            <a href="#busca">Encontrar jogos</a>
+            <a href="#resultados">Resultados</a>
+            <a href="#comparador">Comparar</a>
+        </nav>
+
+        <a href="#busca" class="botao-cabecalho">Começar agora</a>
+
+    </header>
+
+    <main>
+
+        <section class="inicio" id="inicio">
+
+            <div class="conteudo-inicio">
+
+                <span class="etiqueta-inicio">SUA PRÓXIMA AVENTURA COMEÇA AQUI</span>
+
+                <h1>Encontre o jogo <span>perfeito</span> para você.</h1>
+
+                <p>
+                    Descubra jogos de acordo com seu estilo, plataforma e preferências.
+                    Deixe o GameFinder encontrar sua próxima aventura.
+                </p>
+
+                <a href="#busca" class="botao-inicio">
+                    Explorar jogos <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="destaque-inicio">
+                <div class="circulo-destaque"></div>
+                <div class="texto-destaque">
+                    <span>GAMEFINDER</span>
+                    <strong>Descubra. Escolha. Jogue.</strong>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section class="busca" id="busca">
+
+            <div class="titulo-secao">
+                <span class="etiqueta-secao">
+                    <svg class="icone-recomendacao" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 8V4"></path>
+                        <path d="M8 4h8"></path>
+                        <path d="M9 8a3 3 0 0 0-3 3v1a3 3 0 0 0 3 3"></path>
+                        <path d="M15 8a3 3 0 0 1 3 3v1a3 3 0 0 1-3 3"></path>
+                        <path d="M9 15v2a3 3 0 0 0 6 0v-2"></path>
+                        <path d="M12 11v2"></path>
+                        <path d="M5 11H3"></path>
+                        <path d="M21 11h-2"></path>
+                    </svg>
+                    RECOMENDAÇÃO INTELIGENTE
+                </span>
+
+                <h2>Encontre seu próximo jogo</h2>
+                <p>Personalize sua busca e encontre jogos que combinam com você.</p>
+            </div>
+
+            <div class="filtros">
+
+                <div class="campo-filtro">
+                    <label for="genero">
+                        <svg class="icone-filtro" viewBox="0 0 24 24">
+                            <path d="M6 3h12l3 6-9 12L3 9l3-6Z"></path>
+                            <path d="M3 9h18M12 21 9 9l3-6 3 6"></path>
+                        </svg>
+                        Gênero
+                    </label>
+                    <select id="genero">
+                        <option value="qualquer">Qualquer gênero</option>
+                        <option value="acao">Ação</option>
+                        <option value="aventura">Aventura</option>
+                        <option value="rpg">RPG</option>
+                        <option value="estrategia">Estratégia</option>
+                        <option value="simulacao">Simulação</option>
+                        <option value="corrida">Corrida</option>
+                        <option value="esporte">Esporte</option>
+                        <option value="tiro">Tiro</option>
+                        <option value="plataforma">Plataforma</option>
+                        <option value="sandbox">Sandbox</option>
+                        <option value="quebra_cabeca">Quebra-cabeça</option>
+                        <option value="luta">Luta</option>
+                        <option value="roguelike">Roguelike</option>
+                    </select>
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="plataforma">
+                        <svg class="icone-filtro" viewBox="0 0 24 24">
+                            <rect x="3" y="4" width="18" height="13" rx="2"></rect>
+                            <path d="M8 21h8M12 17v4"></path>
+                        </svg>
+                        Plataforma
+                    </label>
+                    <select id="plataforma">
+                        <option value="qualquer">Qualquer plataforma</option>
+                        <option value="pc">PC</option>
+                        <option value="playstation">PlayStation</option>
+                        <option value="xbox">Xbox</option>
+                        <option value="android">Android</option>
+                        <option value="ios">iOS</option>
+                    </select>
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="preco">
+                        <svg class="icone-filtro" viewBox="0 0 24 24">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                        Preço
+                    </label>
+                    <select id="preco">
+                        <option value="qualquer">Qualquer preço</option>
+                        <option value="gratuito">Gratuito</option>
+                        <option value="pago">Pago</option>
+                    </select>
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="modo">
+                        <svg class="icone-filtro" viewBox="0 0 24 24">
+                            <path d="M6 12h4M8 10v4M16 11h.01M19 13h.01"></path>
+                            <path
+                                d="M7 6h10a4 4 0 0 1 3.8 5.2l-1.2 4a3 3 0 0 1-4.8 1.3l-2.1-1.7a1 1 0 0 0-1.4 0l-2.1 1.7a3 3 0 0 1-4.8-1.3l-1.2-4A4 4 0 0 1 7 6Z">
+                            </path>
+                        </svg>
+                        Modo de jogo
+                    </label>
+                    <select id="modo">
+                        <option value="qualquer">Qualquer modo</option>
+                        <option value="solo">Solo</option>
+                        <option value="multiplayer">Multiplayer</option>
+                        <option value="cooperativo">Cooperativo</option>
+                    </select>
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="dificuldade">
+                        <svg class="icone-filtro" viewBox="0 0 24 24">
+                            <path d="M3 20h18M5 20v-5h4v5M10 15V9h4v11M15 9V4h4v16"></path>
+                        </svg>
+                        Dificuldade
+                    </label>
+                    <select id="dificuldade">
+                        <option value="qualquer">Qualquer dificuldade</option>
+                        <option value="facil">Fácil</option>
+                        <option value="medio">Média</option>
+                        <option value="dificil">Difícil</option>
+                    </select>
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="duracao">
+                        <svg class="icone-filtro" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="9"></circle>
+                            <path d="M12 7v5l3 2"></path>
+                        </svg>
+                        Duração
+                    </label>
+                    <select id="duracao">
+                        <option value="qualquer">Qualquer duração</option>
+                        <option value="curta">Curta</option>
+                        <option value="variada">Variada</option>
+                        <option value="longa">Longa</option>
+                    </select>
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="classificacao">
+                        <svg class="icone-filtro" viewBox="0 0 24 24">
+                            <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"></path>
+                            <path d="m9 12 2 2 4-4"></path>
+                        </svg>
+                        Classificação máxima
+                    </label>
+                    <select id="classificacao">
+                        <option value="qualquer">Qualquer classificação</option>
+                        <option value="livre">Livre</option>
+                        <option value="10">Até 10 anos</option>
+                        <option value="12">Até 12 anos</option>
+                        <option value="14">Até 14 anos</option>
+                        <option value="16">Até 16 anos</option>
+                        <option value="18">Até 18 anos</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <button id="buscar" class="botao-buscar">
+                <svg class="icone-linha" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="m20 20-4-4"></path>
+                </svg>
+                Encontrar jogos
+            </button>
+
+            <div class="acoes-busca">
+
+                <button id="surpreenda-me" class="botao-surpresa">
+                    <svg class="icone-linha" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3Z"></path>
+                        <path d="m19 14 1.2 2.8L23 18l-2.8 1.2L19 22l-1.2-2.8L15 18l2.8-1.2L19 14Z"></path>
+                    </svg>
+                    Surpreenda-me!
+                </button>
+
+                <button id="limpar-filtros" class="botao-limpar">
+                    <svg class="icone-linha" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 6h18"></path>
+                        <path d="M8 6V4h8v2"></path>
+                        <path d="m19 6-1 14H6L5 6"></path>
+                        <path d="M10 11v5M14 11v5"></path>
+                    </svg>
+                    Limpar filtros
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section class="resultados" id="resultados">
+
+            <div class="barra-resultados">
+
+                <div class="titulo-resultados">
+                    <span class="etiqueta-secao">SUA SELEÇÃO</span>
+                    <h2>Jogos encontrados</h2>
+
+                    <div class="contadores">
+                        <span id="contador-resultados">0 jogos encontrados</span>
+                        <span id="contador-favoritos">0 favoritos</span>
+                    </div>
+                </div>
+
+                <div class="controles-resultados">
+
+                    <div class="campo-busca-nome">
+                        <label for="busca-nome">Buscar por nome</label>
+                        <input id="busca-nome" type="search" placeholder="Ex.: Minecraft">
+                    </div>
+
+                    <div class="campo-ordenacao">
+                        <label for="ordenacao">Ordenar:</label>
+                        <select id="ordenacao">
+                            <option value="compatibilidade">Maior compatibilidade</option>
+                            <option value="original">Ordem original</option>
+                            <option value="az">Nome: A a Z</option>
+                        </select>
+                    </div>
+
+                    <button id="mostrar-favoritos">
+                        <svg class="icone-linha" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z">
+                            </path>
+                        </svg>
+                        Ver favoritos
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <section class="painel-perfil" id="painel-perfil">
+
+                <div class="titulo-painel">
+                    <span class="etiqueta-secao">SEU PERFIL DE BUSCA</span>
+                    <h3>Seu estilo gamer nesta busca</h3>
+                </div>
+
+                <div id="perfil-conteudo">
+                    <p>Faça uma busca para visualizar seu perfil gamer.</p>
+                </div>
+
+            </section>
+
+
+            <div id="lista-resultados">
+
+                <div class="mensagem-inicial">
+                    <span class="icone-inicial">⌕</span>
+                    <h3>Sua próxima aventura está esperando.</h3>
+                    <p>Escolha suas preferências acima e deixe o GameFinder encontrar jogos para você.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="comparador" id="comparador">
+
+            <div class="titulo-secao">
+                <span class="etiqueta-secao">DECIDA COM MAIS INFORMAÇÃO</span>
+                <h2>Compare dois jogos</h2>
+                <p>Escolha dois títulos encontrados para analisar suas características lado a lado.</p>
+            </div>
+
+            <div class="campos-comparacao">
+
+                <div class="campo-filtro">
+                    <label for="comparar-a">Primeiro jogo</label>
+                    <select id="comparar-a">
+                        <option value="">Faça uma busca primeiro</option>
+                    </select>
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="comparar-b">Segundo jogo</label>
+                    <select id="comparar-b">
+                        <option value="">Faça uma busca primeiro</option>
+                    </select>
+                </div>
+
+                <button id="comparar-jogos" class="botao-buscar">
+                    <svg class="icone-linha" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M8 3H5a2 2 0 0 0-2 2v3"></path>
+                        <path d="M16 3h3a2 2 0 0 1 2 2v3"></path>
+                        <path d="M8 21H5a2 2 0 0 1-2-2v-3"></path>
+                        <path d="M16 21h3a2 2 0 0 0 2-2v-3"></path>
+                        <path d="M8 12h8"></path>
+                        <path d="m13 9 3 3-3 3"></path>
+                    </svg>
+                    Comparar jogos
+                </button>
+
+            </div>
+
+            <div id="resultado-comparacao" class="resultado-comparacao"></div>
+
+        </section>
+
+
+        <div id="modal-jogo" class="modal">
+
+            <div class="conteudo-modal">
+
+                <button id="fechar-modal" class="fechar-modal" aria-label="Fechar janela">
+                    <svg class="icone-linha" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="m18 6-12 12"></path>
+                        <path d="m6 6 12 12"></path>
+                    </svg>
+                </button>
+
+                <div id="detalhes-jogo">
+                    <p>Carregando detalhes...</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <footer class="rodape">
+
+        <a href="#" class="logo">Game<span>Finder</span></a>
+
+        <p>Descubra seu próximo jogo. Sua próxima aventura começa aqui.</p>
+
+        <span>GameFinder © 2026</span>
+
+    </footer>
+
+
+    <script src="https://unpkg.com/tau-prolog/modules/core.js"></script>
+    <script src="https://unpkg.com/tau-prolog/modules/lists.js"></script>
+    <script src="js/prolog.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
